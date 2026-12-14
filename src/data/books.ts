@@ -11,6 +11,14 @@ export interface IBook {
 
 export const books: IBook[] = [
   {
+    title: "Golden Son",
+    subtitle: "Red Rising Saga Book 2",
+    image: "red_rising_2.webp",
+    url: "https://www.amazon.co.uk/Golden-Son-Red-Rising-Book/dp/1444759035",
+    rating: 5,
+    date: new Date("2026-12-14"),
+  },
+  {
     title: "Red Rising",
     subtitle: "Red Rising Saga Book 1",
     image: "red_rising.webp",
