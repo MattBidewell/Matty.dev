@@ -11,6 +11,14 @@ export interface IBook {
 
 export const books: IBook[] = [
   {
+    title: "Ice Planet Barbarians",
+    subtitle: "Ice Planet Barbarians Book 1",
+    image: "ice_planet_barbarians.webp",
+    url: "https://www.amazon.co.uk/Ice-Planet-Barbarians-Ruby-Dixon/dp/0593546024",
+    rating: 5,
+    date: new Date("2026-12-17"),
+  },
+  {
     title: "Golden Son",
     subtitle: "Red Rising Saga Book 2",
     image: "red_rising_2.webp",
